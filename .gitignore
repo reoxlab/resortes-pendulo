@@ -1,0 +1,5 @@
+__pycache__/
+video/*.wav
+video/*.tmp.mp4
+codex-resortes-pendulo.log
+launch.out
