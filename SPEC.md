@@ -1,9 +1,9 @@
 # SPEC — resortes-pendulo (prueba de choque: péndulo contra resorte)
 
 ## Fuente (solo interna, NO en vídeo ni texto de publicación)
-- Autor original: Professor Of Tricks, Facebook reel
+- Autor original: Facebook reel
   `1767981624436913`, publicado 2026-10-01 01:49:38 CST.
-  Datos crudos: `~/workspace/reel-1767981624436913-raw.json`.
+  Datos crudos: ``.
 - Verificación visual por navegador (17:39): unos 12 s, una
   ÚNICA imagen fija, sin animación ni cambio de fotograma. Es
   un diagrama técnico 2D: a la izquierda, un péndulo con pivote
